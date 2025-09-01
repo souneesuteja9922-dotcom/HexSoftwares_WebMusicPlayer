@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  text-align: center;
+  padding: 20px;
+  color: #fff;
+  min-height: 100vh;
+}
+
+.player {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 20px;
+  max-width: 400px;
+  margin: auto;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  backdrop-filter: blur(10px);
+}
+
+h2 {
+  color: #ffdd57;
+  margin-bottom: 15px;
+}
+
+.playlist {
+  margin: 20px 0;
+  text-align: left;
+  list-style: none;
+  padding: 0;
+}
+
+.playlist li {
+  padding: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  transition: background 0.3s;
+}
+
+.playlist li:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.playlist li.active {
+  background: #ffdd57;
+  color: #000;
+  font-weight: bold;
+}
+
+.controls {
+  margin: 15px 0;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  background: #ffdd57;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: #ffc107;
+  transform: scale(1.05);
+}
+
+.progress-container {
+  margin: 15px 0;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: #ffdd57;
+}
